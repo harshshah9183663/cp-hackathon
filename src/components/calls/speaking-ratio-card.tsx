@@ -157,7 +157,7 @@ export function SpeakingRatioCard({
                 ) : null}
               </span>
             </div>
-            <div className="h-3 overflow-hidden rounded-full bg-zinc-800">
+          <div className="h-3 overflow-hidden rounded-full bg-zinc-800">
               <div
                 className="h-full rounded-full bg-gradient-to-r from-blue-500 to-blue-400 transition-[width] duration-500"
                 style={{ width: `${Math.min(100, Math.max(0, a))}%` }}
@@ -180,7 +180,7 @@ export function SpeakingRatioCard({
                 ) : null}
               </span>
             </div>
-            <div className="h-3 overflow-hidden rounded-full bg-zinc-800">
+          <div className="h-3 overflow-hidden rounded-full bg-zinc-800">
               <div
                 className="h-full rounded-full bg-gradient-to-r from-violet-600 to-fuchsia-500 transition-[width] duration-500"
                 style={{ width: `${Math.min(100, Math.max(0, c))}%` }}
